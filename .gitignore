@@ -1,0 +1,152 @@
+# Text Message Archiver - Comprehensive .gitignore
+
+# Sensitive Data & User Backups (NEVER commit real message archives or backups)
+*.db
+*.sqlite
+*.sqlite3
+chat.db
+SMS.db
+*.backup
+*.itunes
+*.plist
+backups/
+archives/
+exports/
+*.jsonl
+*.parquet
+
+# Environment & Secrets
+.env
+.env.local
+.env.*
+*.pem
+*.key
+secrets/
+credentials.json
+
+# Flutter / Dart
+**/build/
+**/.dart_tool/
+**/.packages
+**/.pub-cache/
+**/ios/Flutter/Flutter.framework/
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/ephemeral/
+**/android/.gradle/
+**/android/app/build/
+**/android/app/.cxx/
+**/android/local.properties
+**/android/key.properties
+*.iml
+*.apk
+*.aab
+*.dex
+
+# iOS / Xcode
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/*.xcworkspace
+**/*.xcodeproj
+**/DerivedData/
+**/*.hmap
+**/*.ipa
+**/*.dSYM.zip
+**/*.dSYM
+
+# Android
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# Rust
+**/target/
+**/*.rs.bk
+Cargo.lock  # Uncomment if you want to ignore; usually committed for binaries
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Node / Web (if web viewer added)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+coverage/
+.next/
+out/
+
+# IDEs & Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# OS Generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs & Temp
+*.log
+*.tmp
+*.temp
+logs/
+tmp/
+temp/
+
+# Misc
+*.bak
+*.swp
+*~
